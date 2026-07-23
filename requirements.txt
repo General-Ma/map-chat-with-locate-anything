@@ -1,0 +1,16 @@
+# Runtime and test dependencies. setup scripts install the CUDA build of PyTorch first.
+transformers==4.57.1
+tokenizers==0.22.0
+accelerate>=1.5.2,<2
+gradio>=6,<7
+numpy==1.25.0; python_version < "3.12"
+numpy==1.26.4; python_version >= "3.12"
+Pillow==11.1.0
+pypdfium2==5.12.1
+opencv-python-headless==4.11.0.86
+peft>=0.12,<1
+decord==0.6.0; platform_system != "Darwin"
+lmdb==1.7.5
+safetensors>=0.4
+huggingface-hub>=0.28
+pytest>=8,<10
