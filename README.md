@@ -1,4 +1,4 @@
-# LocateAnything Image Chat
+# MapChatWithLocateAnything
 
 Chat with NVIDIA LocateAnything about one image and see returned boxes or points
 drawn over it.

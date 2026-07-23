@@ -23,6 +23,8 @@ from .prompts import plan_prompt
 from .tiling import deduplicate_detections, make_tiles, remap_detections
 
 
+APP_NAME = "MapChatWithLocateAnything"
+
 WELCOME = (
     "Load an image, then ask a question. I can discuss visible content and draw "
     "locations returned by LocateAnything. Try **Locate all buildings** or "
@@ -210,9 +212,9 @@ def create_demo(
         engine.unload()
         return "Model unloaded; GPU memory released. It will reload on the next question."
 
-    with gr.Blocks(title="LocateAnything Image Chat") as demo:
+    with gr.Blocks(title=APP_NAME) as demo:
         gr.HTML(
-            "<div class='hero'><h1>LocateAnything Image Chat</h1>"
+            f"<div class='hero'><h1>{APP_NAME}</h1>"
             "<div class='hint'>One image · ongoing conversation · spatial answers drawn in place</div></div>"
         )
 

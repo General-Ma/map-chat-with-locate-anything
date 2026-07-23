@@ -1,4 +1,4 @@
-"""Launch LocateAnything Image Chat."""
+"""Launch MapChatWithLocateAnything."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ configure_project_cache()
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
-        description="Have an ongoing conversation with NVIDIA LocateAnything about one image."
+        description="Run MapChatWithLocateAnything with NVIDIA LocateAnything."
     )
     parser.add_argument(
         "--image",

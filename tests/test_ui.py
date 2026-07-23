@@ -1,10 +1,11 @@
 from locate_chat.inference import LocateAnythingEngine
-from locate_chat.ui import create_demo, schedule_server_shutdown
+from locate_chat.ui import APP_NAME, create_demo, schedule_server_shutdown
 
 
 def test_demo_builds_with_current_gradio():
     demo = create_demo(LocateAnythingEngine("nvidia/LocateAnything-3B"))
     assert demo is not None
+    assert demo.title == APP_NAME == "MapChatWithLocateAnything"
 
 
 def test_graceful_shutdown_unloads_model_before_closing(monkeypatch):
