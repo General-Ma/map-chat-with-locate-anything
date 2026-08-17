@@ -179,6 +179,7 @@ class LocateAnythingEngine:
                         temperature=float(temperature),
                         do_sample=temperature > 0,
                         top_p=0.9,
+                        top_k=50,
                         repetition_penalty=1.1,
                         verbose=False,
                     )
